@@ -2,6 +2,7 @@
 
 | Nº / Fecha | Episodio | Publicación |
 | --- | --- | --- |
+| 2026-12-09 | [The Problem Solver for Elon Musk, Jay-Z & Tom Brady \| Alex Spiro](2026-12-09--the-problem-solver-for-elon-musk-jay-z--1000806527808.md) | 2026-12-09 |
 | 2026-12-06 | [Why Capital is Critical in the Age of AI \| Scott Wu, Cognition](2026-12-06--why-capital-is-critical-in-the-age-of--1000805978309.md) | 2026-12-06 |
 | 2026-12-02 | [The $10B AI Assistant Challenging Meta, OpenAI, and xAI \| Noah Shinn, Instinct](2026-12-02--the-10b-ai-assistant-challenging-meta-openai-and--1000805221996.md) | 2026-12-02 |
 | 2026-11-29 | [Taking On Apple & Building a Cult Following \| Carl Pei, Nothing](2026-11-29--taking-on-apple-building-a-cult-following-carl--1000804650228.md) | 2026-11-29 |
