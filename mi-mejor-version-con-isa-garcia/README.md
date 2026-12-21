@@ -2,6 +2,7 @@
 
 | Nº / Fecha | Episodio | Publicación |
 | --- | --- | --- |
+| 241 | [#241: 🐅 El síndrome de la niña buena: ira, límites y dar de más 🐅](241--el-sindrome-de-la-nina-buena-ira-limites--1000808325544.md) | 2026-12-18 |
 | 240 | [#240: Cómo pensar como una gran estratega (6 principios)](240--como-pensar-como-una-gran-estratega-6-principios--1000803025970.md) | 2026-11-19 |
 | 239 | [#239: Cómo tener años más efectivos](239--como-tener-anos-mas-efectivos--1000801304806.md) | 2026-11-11 |
 | 238 | [#238: Lo difícil no es poner límites, es soportar que dejen de quererte [Emi Ribadeneira entrevista a Isa]](238--lo-dificil-no-es-poner-limites-es-soportar--1000800099726.md) | 2026-11-05 |

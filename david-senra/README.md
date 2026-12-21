@@ -2,6 +2,7 @@
 
 | Nº / Fecha | Episodio | Publicación |
 | --- | --- | --- |
+| 2026-12-20 | [Inside the Mind of MrBeast](2026-12-20--inside-the-mind-of-mrbeast--1000808494159.md) | 2026-12-20 |
 | 2026-12-16 | [Why Good Ideas Die Inside Companies \| Karim Atiyeh, Ramp](2026-12-16--why-good-ideas-die-inside-companies-karim-atiyeh-ramp--1000807853256.md) | 2026-12-16 |
 | 2026-12-13 | [The Case for AI Optimism \| DHH & Tobi Lütke](2026-12-13--the-case-for-ai-optimism-dhh-tobi-lutke--1000807240629.md) | 2026-12-13 |
 | 2026-12-09 | [The Problem Solver for Elon Musk, Jay-Z & Tom Brady \| Alex Spiro](2026-12-09--the-problem-solver-for-elon-musk-jay-z--1000806527808.md) | 2026-12-09 |
