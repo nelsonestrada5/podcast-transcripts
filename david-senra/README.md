@@ -2,6 +2,7 @@
 
 | Nº / Fecha | Episodio | Publicación |
 | --- | --- | --- |
+| 2026-12-27 | [How to Compete & Win in the Age of AI \| Bret Taylor, Sierra](2026-12-27--how-to-compete-win-in-the-age-of-ai--1000809592628.md) | 2026-12-27 |
 | 2026-12-23 | [A Media & Marketing Masterclass \| Jordi Hays & John Coogan, TBPN](2026-12-23--a-media-marketing-masterclass-jordi-hays-john-coogan--1000809031780.md) | 2026-12-23 |
 | 2026-12-20 | [Inside the Mind of MrBeast](2026-12-20--inside-the-mind-of-mrbeast--1000808494159.md) | 2026-12-20 |
 | 2026-12-16 | [Why Good Ideas Die Inside Companies \| Karim Atiyeh, Ramp](2026-12-16--why-good-ideas-die-inside-companies-karim-atiyeh-ramp--1000807853256.md) | 2026-12-16 |
