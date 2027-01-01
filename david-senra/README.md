@@ -2,6 +2,7 @@
 
 | Nº / Fecha | Episodio | Publicación |
 | --- | --- | --- |
+| 2026-12-31 | [A Year With The World’s Greatest Founders \| 2026](2026-12-31--a-year-with-the-world-s-greatest-founders-2026--1000810284768.md) | 2026-12-31 |
 | 2026-12-30 | [How to Build Products People Love \| Jason Fried, 37signals](2026-12-30--how-to-build-products-people-love-jason-fried--1000810089453.md) | 2026-12-30 |
 | 2026-12-27 | [How to Compete & Win in the Age of AI \| Bret Taylor, Sierra](2026-12-27--how-to-compete-win-in-the-age-of-ai--1000809592628.md) | 2026-12-27 |
 | 2026-12-23 | [A Media & Marketing Masterclass \| Jordi Hays & John Coogan, TBPN](2026-12-23--a-media-marketing-masterclass-jordi-hays-john-coogan--1000809031780.md) | 2026-12-23 |
